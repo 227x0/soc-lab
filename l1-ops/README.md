@@ -37,6 +37,8 @@ attack happens
 | SSH brute-force (Wazuh 40112/5763) | [runbooks/rb-ssh-bruteforce.md](runbooks/rb-ssh-bruteforce.md) |
 | DNS anomaly / exfiltration (Suricata dns + dnsmasq log) | [runbooks/rb-dns-anomaly.md](runbooks/rb-dns-anomaly.md) |
 | Web attack on Juice Shop (100100 SQLi, 31164) | [runbooks/rb-web-attack.md](runbooks/rb-web-attack.md) |
+| Suspicious process execution (auditd 100200, EDR) | [runbooks/rb-suspicious-process.md](runbooks/rb-suspicious-process.md) |
+| User-reported phishing email | [runbooks/rb-phishing.md](runbooks/rb-phishing.md) |
 
 ## Records
 
