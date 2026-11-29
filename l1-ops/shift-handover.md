@@ -1,4 +1,4 @@
-# Shift handover — template
+# Shift handover: template
 
 _Date/time (UTC): ______  Analyst: ______  ->  Next: _______
 
@@ -31,4 +31,4 @@ _Date/time (UTC): ______  Analyst: ______  ->  Next: _______
 
 ---
 Rules of the template: a handover must let the next analyst act WITHOUT
-calling you. If they would have to ask — the note is incomplete.
+calling you. If they would have to ask, the note is incomplete.

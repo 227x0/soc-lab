@@ -1,4 +1,4 @@
-# L1 Operations — the analyst workstation
+# L1 Operations: the analyst workstation
 
 This lab emulates a real L1 SOC desk: an alert queue, triage runbooks,
 an incident register, and an escalation path. Everything below runs in
@@ -42,14 +42,14 @@ attack happens
 
 ## Records
 
-- [incident-register.csv](incident-register.csv) — every triaged alert, one line
-- [shift-handover.md](shift-handover.md) — template for shift change notes
+- [incident-register.csv](incident-register.csv): every triaged alert, one line
+- [shift-handover.md](shift-handover.md): template for shift change notes
 
 ## Email alert configuration (fixed 2026-11-19)
 
 - `smtp_server` in manager ossec.conf must be the HOST ip (192.168.100.22),
-  not `localhost` — inside the container localhost is the container itself.
+  not `localhost`: inside the container localhost is the container itself.
 - postfix on u1 must listen on all interfaces:
   `postconf -e "inet_interfaces = all"` + add docker subnet to `mynetworks`,
   then `systemctl restart postfix` (reload is NOT enough for inet_interfaces).
-- `<email_alert_level>9</email_alert_level>` — L12 was too quiet for an L1 queue.
+- `<email_alert_level>9</email_alert_level>`: L12 was too quiet for an L1 queue.

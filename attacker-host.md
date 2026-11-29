@@ -20,4 +20,4 @@ an autonomous "red team agent" run from here.
   disk-full incident (see lessons-learned.md).
 - After each attack wave, the red team reports the exact techniques and
   commands used. The blue team compares that list against what was
-  actually detected — the delta is the learning material.
+  actually detected. The delta is the learning material.

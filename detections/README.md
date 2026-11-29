@@ -2,7 +2,7 @@
 
 This folder holds custom Wazuh rules developed for the home lab.
 
-## Rule 100001 — Juice Shop admin API enumeration
+## Rule 100001: Juice Shop admin API enumeration
 
 - **File:** `local_rules.xml`
 - **What it detects:** `GET /api/Users` in nginx `access.log`

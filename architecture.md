@@ -27,7 +27,7 @@ side beyond what the host provides.
 | VM | IP | Role | Specs |
 |---|---|---|---|
 | Kali | 192.168.100.20 | Attacker (red team) | rolling |
-| u1 | 192.168.100.22 | SIEM server — **never attacked** | Ubuntu Server 26.04, 6GB RAM, 4 vCPU, 30GB disk |
+| u1 | 192.168.100.22 | SIEM server: **never attacked** | Ubuntu Server 26.04, 6GB RAM, 4 vCPU, 30GB disk |
 | u3 | 192.168.100.24 | Target / victim host | Ubuntu Server |
 
 ## Detection layers on the target

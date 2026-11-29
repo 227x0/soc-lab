@@ -29,13 +29,13 @@ Any of:
 ## Escalate to L2 with
 
 - src_ip, domain, query count, time window, both telemetry sources
-- captured labels (chunks) — L2 can decode/reassemble
+- captured labels (chunks): L2 can decode/reassemble
 - note: data is base64-ENCODED (not encrypted) -> content recoverable
 
 ## Contain (lab / prod)
 
 - block src IP at firewall, isolate host
-- force DNS through internal resolver only (egress filtering) — closes the pipe
+- force DNS through internal resolver only (egress filtering): closes the pipe
 
 ## Document
 

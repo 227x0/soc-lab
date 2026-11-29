@@ -14,7 +14,7 @@ Any of:
    `auid`, `uid`, `tty`, session id. No tty + auid set = non-interactive
    (script/cron/SSH one-liner), not a human at a keyboard.
 2. **Who ran it**: `auid` (login user) vs `uid` (effective). auid=u3, uid=root
-   means the user escalated (sudo) — expected for admins, odd for service accounts.
+   means the user escalated (sudo): expected for admins, odd for service accounts.
 3. **What spawned it**: ppid chain. `sshd -> bash -c "..."` = remote command.
    `www-data -> /bin/sh` = web compromise. cron/systemd = check the unit/crontab.
 4. **Burst check**: N execve events within a second right after a session opens

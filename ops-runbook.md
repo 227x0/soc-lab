@@ -41,7 +41,7 @@ short u3+Kali sessions.** Never let attackers chat with a dead indexer.
 
 ## Snapshots
 
-- u1: `wazuh-works` — taken right after the clean reinstall was verified.
+- u1: `wazuh-works`. Taken right after the clean reinstall was verified.
 - u3: taken with Juice Shop + Suricata + agent fully configured.
 
 A broken VM rolls back in minutes instead of hours. Re-take snapshots after
@@ -79,7 +79,7 @@ Verify all three hosts agree within a minute before any timed exercise.
 
 Windhawk injects its engine DLL into new processes; VirtualBox's process
 hardening rejects that and the VM dies at startup (`Error -5637 in
-supR3HardNtChildPurify`, exit code 1). Exclusion lists do not help — the
+supR3HardNtChildPurify`, exit code 1). Exclusion lists do not help; the
 injection itself is the problem.
 
 Resolution: the Windhawk service is set to **Manual** and stays stopped
@@ -100,7 +100,7 @@ re-enables services, check `Get-Service Windhawk`.
 ## Hunt hygiene: time normalization
 
 Lesson from SOC-2026-005: before any hunt, verify (a) host clock timezone
-(u3 runs UTC) and (b) dashboard rendering TZ (CET, UTC+1) — and normalize
+(u3 runs UTC) and (b) dashboard rendering TZ (CET, UTC+1), and normalize
 everything to UTC. A one-hour offset silently invalidated the first
 file-window searches (`find -newermt`, `ausearch --start`). Rule: if a hunt
 finds nothing, check the clocks before concluding "no evidence".
